@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VaultCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5112ea7ee68c920b6e08f3ceea8f2a6d6281464a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f5b76c78477edd1f2dd296430b88f955f590dfd")]
 [assembly: System.Reflection.AssemblyProductAttribute("VaultCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VaultCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
