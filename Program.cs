@@ -142,7 +142,7 @@ async Task MenuDekripsi()
         vaultFilePath = input!;
     else
     {
-        Console.WriteLine("[!] File tidak ditemukan.");
+        Console.WriteLine("[!] File tidak ditemukan");
         return;
     }
 
